@@ -1,6 +1,6 @@
-# 🔐 Privacy Policy — 🌥️ Charlene's Weather
+<h1>🔐 Privacy Policy — <sub><img src="https://codeberg.org/callihn/CharlenesWeather/raw/branch/main/icon.png" height="40" width="40" alt="Charlene's Weather Icon"></sub>&nbsp;<b>Charlene's Weather</b></h1>
 
-Last updated: November 27, 2026
+Last updated: November 29, 2026
 
 ## 💿 Data Collection ✅
 
@@ -13,7 +13,6 @@ The app requests location permission for one purpose only: to determine the near
 - Location data is used **locally on your device** and is never sent to any server controlled by the app developer
 - The only network requests made are directly to the National Weather Service API (`api.weather.gov`) and radar.weather.gov, which receive your approximate lat/lon coordinates as part of standard weather data requests
 - Background location permission is requested solely to keep widget and background weather updates working when the app is not in the foreground
-- You can manually search for a city or use a persistent second location instead of GPS
 
 ## 🔔 Notifications ✅
 
