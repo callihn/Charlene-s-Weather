@@ -108,4 +108,8 @@ No third-party weather APIs, no ads, no analytics, no data collection.
 
 📦 Download:
 
-<a href="https://apkpure.com/charlene-s-weather/com.matts.weather"><img src="https://codeberg.org/callihn/CharlenesWeather/raw/branch/main/apkpure_button.png" height="50" alt="Charlene's Weather Download"></a>
+**Current version: 2.4.2**
+
+⬇️ **[Download Charlene's Weather from MattsFreedomApps.com](https://mattsfreedomapps.com/download/CharlenesWeather)**
+
+App page: [MattsFreedomApps.com/CharlenesWeather](https://mattsfreedomapps.com/CharlenesWeather) · [Privacy Policy](https://mattsfreedomapps.com/apps/charlenes-weather/privacy) · Support: [support@mattsfreedomapps.com](mailto:support@mattsfreedomapps.com)

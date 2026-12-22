@@ -1,6 +1,8 @@
 <h1>🔐 Privacy Policy — <sub><img src="https://codeberg.org/callihn/CharlenesWeather/raw/branch/main/icon.png" height="40" width="40" alt="Charlene's Weather Icon"></sub>&nbsp;<b>Charlene's Weather</b></h1>
 
-Last updated: November 29, 2026
+Last updated: December 22, 2026
+
+Current version of this policy: https://mattsfreedomapps.com/apps/charlenes-weather/privacy
 
 ## 💿 Data Collection ✅
 
@@ -63,4 +65,4 @@ If this policy changes, the updated date at the top will be revised.
 
 ## 📨 Contact
 
-If you have questions about this privacy policy or encounter issues with the app, contact the developer on Telegram: **@LittleRockNative**
+If you have questions about this privacy policy or encounter issues with the app, contact the developer at [privacy@mattsfreedomapps.com](mailto:privacy@mattsfreedomapps.com) or [support@mattsfreedomapps.com](mailto:support@mattsfreedomapps.com), or on Telegram: **@LittleRockNative**
