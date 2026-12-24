@@ -115,3 +115,7 @@ No third-party weather APIs, no ads, no analytics, no data collection.
 ⬇️ **[Download Charlene's Weather from MattsFreedomApps.com](https://mattsfreedomapps.com/download/CharlenesWeather)**
 
 App page: [MattsFreedomApps.com/CharlenesWeather](https://mattsfreedomapps.com/CharlenesWeather) · [Privacy Policy](https://mattsfreedomapps.com/apps/charlenes-weather/privacy) · Support: [support@mattsfreedomapps.com](mailto:support@mattsfreedomapps.com)
+
+---
+
+© 2026 Matthew L. A. Callihan — Matt's Freedom Apps. All rights reserved.
