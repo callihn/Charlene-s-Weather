@@ -65,4 +65,4 @@ If this policy changes, the updated date at the top will be revised.
 
 ## 📨 Contact
 
-If you have questions about this privacy policy or encounter issues with the app, contact the developer at [privacy@mattsfreedomapps.com](mailto:privacy@mattsfreedomapps.com) or [support@mattsfreedomapps.com](mailto:support@mattsfreedomapps.com), or on Telegram: **@LittleRockNative**
+If you have questions about this privacy policy or encounter issues with the app, contact the developer at [privacy@mattsfreedomapps.com](mailto:privacy@mattsfreedomapps.com?subject=Charlene%27s%20Weather%20privacy%20policy%20question) or [support@mattsfreedomapps.com](mailto:support@mattsfreedomapps.com?subject=Charlene%27s%20Weather%20support).
