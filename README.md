@@ -1,6 +1,6 @@
-<p align="center"><a href="https://mattsfreedomapps.com/CharlenesWeather"><img src="https://mattsfreedomapps.com/assets/download-button.png" alt="Download Charlene's Weather free at MattsFreedomApps.com" width="320"></a></p>
+<p align="center"><a href="https://mattsfreedomapps.com/CharlenesWeather"><img src="https://mattsfreedomapps.com/assets/download-button-v5.png" alt="Download Charlene's Weather free at MattsFreedomApps.com" width="320"></a></p>
 
-<h1><sub><img src="https://codeberg.org/callihn/CharlenesWeather/raw/branch/main/icon.png" height="40" width="40" alt="Charlene's Weather Icon"></sub>&nbsp;<b>Charlene's Weather</b></h1>
+<h1><sub><img src="https://mattsfreedomapps.com/assets/charlenes-weather-icon.png" height="40" width="40" alt="Charlene's Weather Icon"></sub>&nbsp;<b>Charlene's Weather</b></h1>
 
 *Created by Matthew Callihan in loving memory of his wife Charlene — a devoted wife, California native, Skywarn Weather Spotter and lifelong weather enthusiast.*
 
